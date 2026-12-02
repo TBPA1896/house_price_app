@@ -8,6 +8,7 @@ dataset, shows its performance, and predicts the price of a new house.
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
+pip install statsmodels
 python generate_data.py         # (optional) regenerates data/house_prices.csv
 streamlit run app.py
 ```
